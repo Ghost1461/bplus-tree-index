@@ -109,3 +109,8 @@ bplus-tree-index/
 - Bulk loading may leave the final leaf underfilled.
 - Run bulk loading in a dedicated working directory without existing `run*.csv`, `temp_merge*.csv` or `merged.csv` files: these names are used for temporary files and may be overwritten or removed.
 - The original full-size dataset was unavailable, so results have not been reproduced on it.
+
+## Authors
+
+- Taha Buğra Küçükenez
+- Ayla Shamsi
