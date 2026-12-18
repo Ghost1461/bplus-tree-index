@@ -1,0 +1,10 @@
+*.exe
+*.o
+/bplus_tree
+/run*.csv
+/temp_merge*.csv
+/merged.csv
+/yok_atlas.csv
+/data/yok_atlas.csv
+__pycache__/
+.vscode/
